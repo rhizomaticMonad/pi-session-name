@@ -13,7 +13,7 @@ Automatic conversation titles for interactive [Pi](https://github.com/earendil-w
 Requires Pi APIs available in version 1.2.0. Older versions have not been verified. Your Pi model registry and authentication must support the configured naming model; there is no automatic model fallback.
 
 ```sh
-pi install git:github.com/drawde-nadroj/pi-session-name
+pi install git:github.com/rhizomaticMonad/pi-session-name
 ```
 
 Run `/reload` in an existing Pi session, then `/new` to start an unnamed conversation. Send a message and check `/name-status`.
